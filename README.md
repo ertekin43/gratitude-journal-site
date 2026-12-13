@@ -7,7 +7,7 @@ Tüm sayfalar (EN/TR/DE/FR/ES/JA) ve içerik korunmuştur. Üzerine bir three.js
 
 ## 3D bölümler
 - **Hero:** Resmi sahne derinlik haritalı parallax + su parıltısı + gün doğumu ışıması, gerçek 3D telefon (ekran içeriği sayfadaki metinlerden çizilir, dile göre değişir), süzülen yapraklar ve ışık tozları.
-- **Kütüphane:** 9 kitaplık 3D kapak akışı (sürükle, tıkla, ok tuşları, noktalar; otomatik döner).
+- **Kütüphane:** 8 kitaplık 3D kapak akışı (sürükle, tıkla, ok tuşları, noktalar; otomatik döner).
 - **Görünüm / Premium:** DOM'a hizalı 3D tema kartları (üzerine gelince eğilir, ışık süpürür).
 - **Geçmiş ve Profil:** Yıllık mozaiği temsil eden 53×7 3D sütun ızgarası (arka plan).
 - **Sayfa geneli:** Kaydırmayla parallax yapan hafif yaprak katmanı.

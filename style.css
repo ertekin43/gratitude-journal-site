@@ -676,7 +676,7 @@ h2 + p,
   animation-delay: -0.45s;
 }
 .shelf {
-  grid-template-columns: repeat(9, 1fr);
+  grid-template-columns: repeat(8, minmax(0, 1fr));
   gap: 1.25%;
 }
 .shelf img {
@@ -811,7 +811,7 @@ footer .bar {
     font-size: 19px;
   }
   .shelf {
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 25px;
   }
   .split {
@@ -931,7 +931,7 @@ footer .bar {
     font-size: 16px;
   }
   .shelf {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 24px 14px;
   }
   .shelf figcaption {
