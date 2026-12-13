@@ -1,5 +1,8 @@
 # Gratitude Journal — three.js sürümü
 
+Yayın: https://gratitude-journal-site.vercel.app/
+Kaynak: https://github.com/ertekin43/gratitude-journal-site
+
 Tüm sayfalar (EN/TR/DE/FR/ES/JA) ve içerik korunmuştur. Üzerine bir three.js katmanı eklendi (`gl.js`, three.js içinde paketlenmiş, internet gerektirmez).
 
 ## 3D bölümler
@@ -12,7 +15,7 @@ Tüm sayfalar (EN/TR/DE/FR/ES/JA) ve içerik korunmuştur. Üzerine bir three.js
 ## Çalıştırma
 ES/WebGL dokuları güvenlik nedeniyle `file://` ile yüklenemez; bu durumda site otomatik olarak orijinal HTML/CSS tasarımına düşer. 3D için bir sunucudan açın:
 
-    python3 -m http.server 8000     # sonra http://localhost:8000
+    cd website && python3 -m http.server 8000     # sonra http://localhost:8000
 
 ya da herhangi bir statik hosting'e (Netlify, GitHub Pages, Vercel…) yükleyin.
 
