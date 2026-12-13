@@ -1,0 +1,7 @@
+{
+  "name": "gratitude-journal-3d",
+  "private": true,
+  "scripts": { "build": "esbuild main.js --bundle --minify --format=iife --target=es2020 --outfile=../gl.js" },
+  "dependencies": { "three": "^0.187.0" },
+  "devDependencies": { "esbuild": "^0.25.0" }
+}
